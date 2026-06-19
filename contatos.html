@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contatos - Next KM</title>
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+
+</head>
+
+<body>
+
+  <header class="topo">
+    <div class="container py-4">
+      <h2 class="m-0">NEXT KM</h2>
+      <p class="m-0">O seu próximo KM começa por aqui!</p>
+    </div>
+  </header>
+  <nav class="navbar navbar-expand-lg" navbar-dark>
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img class="img-logo" src="img/logo2.png" alt="Logo da Next KM">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="div-items">
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active a-text" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link a-text" href="produtos.html">Produtos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link a-text" href="#">Contatos</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="div-personc">
+      <div class="form-main">
+        <section class="row justify-content-center">
+          <div class="col-lg-8">
+            <h2 class="titulo-secao mb-4 div-center">Formulário de contato</h2>
+            <img class="img-logo1" src="img/logo2.png" alt="Logo Next KM.">
+            <form class="card-form p-4 p-md-5">
+              <div class="mb-3">
+                <label for="nome" class="form-label">Nome completo</label>
+                <input type="text" class="form-control" id="nome" placeholder="Digite seu nome completo">
+              </div>
+
+              <div class="mb-3">
+                <label for="email" class="form-label">E-mail</label>
+                <input type="email" class="form-control" id="email" placeholder="nome@exemplo.com">
+              </div>
+
+              <div class="mb-3">
+                <label for="telefone" class="form-label">Telefone</label>
+                <input type="tel" class="form-control" id="telefone" placeholder="(00) 00000-0000">
+              </div>
+
+              <div class="mb-3">
+                <label for="assunto" class="form-label">Assunto</label>
+                <select class="form-select" id="assunto">
+                  <option selected>Selecione uma opção</option>
+                  <option value="duvida">Dúvidas sobre compras</option>
+                  <option value="suporte">Consultoria</option>
+                  <option value="orcamento">Desafio RP mensal</option>
+                </select>
+              </div>
+
+              <div class="mb-3">
+                <label for="mensagem" class="form-label">Mensagem</label>
+                <textarea class="form-control" id="mensagem" rows="5" placeholder="Escreva sua mensagem"></textarea>
+              </div>
+
+              <div class="form-check mb-4">
+                <input class="form-check-input" type="checkbox" value="" id="confirmacao">
+                <label class="form-check-label" for="confirmacao">
+                  Concordo em receber retorno por e-mail.
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg">Enviar mensagem</button>
+            </form>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-back">
+    <div class="div-footer">
+      <div class="div-footer-cont">
+        <p>Email: contato@nextkm.com</p>
+        <p>Telefone: (11) 99999-9999</p>
+        <p>Instagram: <a class="a-cont" href="https://www.instagram.com/morales__thalys/">@nextkm</a> </p>
+      </div>
+      <div class="div-footer-ul">
+        <ul>
+          <p>Horário de entrega:</p>
+          <li>Segunda à Sexta: 08:00 às 18:00</li>
+          <li>Sábado : 09:00 às 10:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="div-footer-p">
+      <p> Copyright © 2026 NEXT KM.</p>
+    </div>
+
+
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+    </script>
+</body>
+
+</html
